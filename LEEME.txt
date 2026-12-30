@@ -1,0 +1,5 @@
+FOLLOPOLY
+Probar en tu PC: instala Node.js, abre la carpeta y ejecuta: npm install && npm start  (http://localhost:3000)
+Publicar: sube la carpeta a un repositorio de GitHub. En render.com crea un "Web Service" con ese repositorio,
+Build: npm install   Start: npm start. Comparte el enlace de la sala que copias desde el juego.
+Ojo: en planes gratis el servidor se duerme y las partidas guardadas pueden borrarse.
